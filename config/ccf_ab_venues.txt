@@ -1,0 +1,20 @@
+# 示例关键词（可按 CCF 最新列表维护）
+neurips
+icml
+iclr
+aaa i
+cvpr
+eccv
+iccv
+acl
+emnlp
+naacl
+kdd
+www
+sigir
+aaai
+ijcai
+tpami
+ijcv
+jmlr
+aij
